@@ -1,0 +1,332 @@
+[
+ {
+  "page": "architecture",
+  "title": "Architecture",
+  "lead": "Lines, light and the places people build.",
+  "theme": "dark",
+  "photos": [
+   {
+    "name": "kyoto",
+    "caption": "Kyoto Station",
+    "alt": "Steel lattice roof seen from below"
+   },
+   {
+    "name": "wien",
+    "caption": "Vienna Opera House",
+    "alt": "Tiers of red boxes filled with audience"
+   },
+   {
+    "name": "prague",
+    "caption": "Prague Castle",
+    "alt": "Gothic cathedral towers and rose window"
+   },
+   {
+    "name": "peranakan",
+    "caption": "Peranakan shophouses, Singapore",
+    "alt": "Colourful shuttered shophouses under a blue sky"
+   },
+   {
+    "name": "p14",
+    "caption": "ISTA, Austria",
+    "alt": "A glass pavilion with a wave-shaped roof at dusk"
+   },
+   {
+    "name": "p18",
+    "caption": "Windmill, Leiden",
+    "alt": "A windmill against a clear blue evening sky"
+   },
+   {
+    "name": "p02",
+    "caption": "Stockholm",
+    "alt": "A cyclist passing a brick building lit by low sun"
+   },
+   {
+    "name": "p08",
+    "caption": "Stockholm",
+    "alt": "Lit windows of a building facade with a person walking past"
+   },
+   {
+    "name": "p15",
+    "caption": "New York",
+    "alt": "Black and white skyscrapers with the sun between them"
+   },
+   {
+    "name": "p16",
+    "caption": "KAIST",
+    "alt": "The tiled corner of a building against a dark sky"
+   },
+   {
+    "name": "p03",
+    "caption": "CDG",
+    "alt": "Black and white steel roof trusses converging into the distance"
+   },
+   {
+    "name": "p04",
+    "caption": "NUS",
+    "alt": "Tall residential towers with planted balconies"
+   },
+   {
+    "name": "p05",
+    "caption": "Bontae, Jeju",
+    "alt": "Sky framed by a square concrete opening"
+   },
+   {
+    "name": "p10",
+    "caption": "Jeju",
+    "alt": "A circular glass dome above tiers of balconies"
+   },
+   {
+    "name": "p09",
+    "caption": "Bangkok",
+    "alt": "Black and white atrium rising to a glazed wall"
+   },
+   {
+    "name": "p06",
+    "caption": "Leiden",
+    "alt": "Black and white windmill seen from below"
+   },
+   {
+    "name": "p01",
+    "caption": "",
+    "alt": "Rows of round skylights in a dark ceiling"
+   },
+   {
+    "name": "p51",
+    "caption": "",
+    "alt": "Black and white view up an atrium of blocks and glazing"
+   },
+   {
+    "name": "p52",
+    "caption": "",
+    "alt": "Sky framed by the stone walls of a courtyard"
+   },
+   {
+    "name": "p53",
+    "caption": "",
+    "alt": "White facade with visitors at two windows"
+   },
+   {
+    "name": "p57",
+    "caption": "",
+    "alt": "A stone church with red roofs behind a bare tree"
+   }
+  ]
+ },
+ {
+  "page": "landscape",
+  "title": "Landscape &amp; Nature",
+  "lead": "Quiet weather and wide horizons.",
+  "theme": "parchment",
+  "photos": [
+   {
+    "name": "ise",
+    "caption": "The Gulf of Ise, Japan",
+    "alt": "A boat on calm water at sunset"
+   },
+   {
+    "name": "lucca",
+    "caption": "Lucca, Italy",
+    "alt": "A hilltop town rising out of low cloud"
+   },
+   {
+    "name": "are",
+    "caption": "Åre, Sweden",
+    "alt": "A small stand of trees on a snowfield in mist"
+   },
+   {
+    "name": "p22",
+    "caption": "Åre, Sweden",
+    "alt": "A line of pines on a snowfield under broken cloud"
+   },
+   {
+    "name": "p61",
+    "caption": "Åre, Sweden",
+    "alt": "Black and white stand of trees on a snowfield"
+   },
+   {
+    "name": "swan",
+    "caption": "Lake Geneva",
+    "alt": "A white swan on turquoise water"
+   },
+   {
+    "name": "p25",
+    "caption": "Iława",
+    "alt": "A wooden jetty with ducks on a lake"
+   },
+   {
+    "name": "p54",
+    "caption": "",
+    "alt": "A pier on a quiet sea under a teal sky"
+   },
+   {
+    "name": "p49",
+    "caption": "",
+    "alt": "A pink and red sunset over a lake with two empty chairs"
+   },
+   {
+    "name": "p24",
+    "caption": "Jeju",
+    "alt": "Waves breaking on black rocks under a heavy sky"
+   },
+   {
+    "name": "p19",
+    "caption": "",
+    "alt": "Clouds over a pale green sea"
+   },
+   {
+    "name": "p26",
+    "caption": "Tuscany",
+    "alt": "Sun behind clouds above dark trees and hills"
+   },
+   {
+    "name": "p60",
+    "caption": "",
+    "alt": "A wide evening sky over a city skyline"
+   },
+   {
+    "name": "p37",
+    "caption": "",
+    "alt": "Black and white forest of tall straight trunks"
+   },
+   {
+    "name": "p21",
+    "caption": "CheongPyong",
+    "alt": "A wide bare tree above a tiled roof"
+   },
+   {
+    "name": "p33",
+    "caption": "Four seasons",
+    "alt": "The same tree above a roof in four seasons"
+   }
+  ]
+ },
+ {
+  "page": "city",
+  "title": "City &amp; Night",
+  "lead": "Streets and skylines after dark.",
+  "theme": "dark-2",
+  "photos": [
+   {
+    "name": "stockholm",
+    "caption": "Stockholm",
+    "alt": "A tree-lined path with lamps on wet ground at night"
+   },
+   {
+    "name": "daejeon",
+    "caption": "Daejeon",
+    "alt": "Rooftops and distant towers lit up at night"
+   },
+   {
+    "name": "namdaemun",
+    "caption": "Namdaemun, Seoul",
+    "alt": "The lit gate among city streets at night"
+   },
+   {
+    "name": "p28",
+    "caption": "Daejeon",
+    "alt": "Black and white night skyline under bright clouds"
+   },
+   {
+    "name": "p20",
+    "caption": "Huddinge",
+    "alt": "A snow-covered station and road at dusk"
+   },
+   {
+    "name": "p63",
+    "caption": "",
+    "alt": "A red train behind snow-covered trees"
+   },
+   {
+    "name": "p29",
+    "caption": "NK, Stockholm",
+    "alt": "A department store window display with a glowing moon"
+   },
+   {
+    "name": "p30",
+    "caption": "Notre-Dame under repair",
+    "alt": "Cranes and scaffolding under the moon"
+   },
+   {
+    "name": "p50",
+    "caption": "",
+    "alt": "Points of white light scattered in darkness"
+   }
+  ]
+ },
+ {
+  "page": "people",
+  "title": "People, Art &amp; Performance",
+  "lead": "Dancers, stages and the people who look.",
+  "theme": "light",
+  "photos": [
+   {
+    "name": "ballet",
+    "caption": "Ballet, Singapore",
+    "alt": "Two ballet dancers on pointe"
+   },
+   {
+    "name": "stage",
+    "caption": "At the stage, Daejeon",
+    "alt": "An orchestra stage in silhouette against violet light"
+   },
+   {
+    "name": "orsay",
+    "caption": "Musée d’Orsay, Paris",
+    "alt": "A visitor photographing a water lilies painting"
+   },
+   {
+    "name": "p56",
+    "caption": "",
+    "alt": "An orchestra pit with lamps on the music stands, seen from above"
+   },
+   {
+    "name": "p48",
+    "caption": "",
+    "alt": "A busy dining room in front of a large clock window"
+   },
+   {
+    "name": "p65",
+    "caption": "",
+    "alt": "People in silhouette before a large aquarium"
+   }
+  ]
+ },
+ {
+  "page": "air",
+  "title": "From the Air",
+  "lead": "The view from the window seat.",
+  "theme": "dark",
+  "photos": [
+   {
+    "name": "icn",
+    "caption": "ICN",
+    "alt": "Sun over a layer of clouds"
+   },
+   {
+    "name": "vie",
+    "caption": "VIE",
+    "alt": "Striped farmland below a wing with a red tip"
+   },
+   {
+    "name": "athens",
+    "caption": "Athens, Greece",
+    "alt": "Black and white coastline and sea under clouds"
+   },
+   {
+    "name": "p40",
+    "caption": "ARN–KRN",
+    "alt": "An aircraft wing above clouds under a deep blue sky"
+   },
+   {
+    "name": "p42",
+    "caption": "ICN",
+    "alt": "Black and white island under a small cloud"
+   },
+   {
+    "name": "p47",
+    "caption": "",
+    "alt": "City lights along a coast seen from above at dusk"
+   }
+  ]
+ }
+]

@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+
+# local only
+CLAUDE.md
+DESIGN.md
+classification/
